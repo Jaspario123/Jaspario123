@@ -19,6 +19,7 @@ What I've worked on:
 * If statements
 * Objects
 * Recursions
+
 (successful coding I've done should be pinned on my profile.P
 
 
