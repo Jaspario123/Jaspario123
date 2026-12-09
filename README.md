@@ -6,10 +6,12 @@ Hello. I'm Jasper. I am currently just your average high-school student currentl
 
 <br>
 <br>
+
 ### Stuff i enjoy 
 
 <br>
 <br>
+
 ### What i am currently working on and what i have worked on.
 *
 
