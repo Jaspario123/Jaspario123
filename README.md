@@ -28,9 +28,9 @@ What i've worked on:
 <br>
 <br>
 
-### Coding languages I have worked with.
+### Coding languages I have worked with and technologies i've used.
 <code><img width="20" src="https://user-images.githubusercontent.com/25181517/183423507-c056a6f9-1ba8-4312-a350-19bcbc5a8697.png" alt="Python" title="Python"/></code> &nbsp;
-
+<code><img width="20" src="https://user-images.githubusercontent.com/25181517/192108891-d86b6220-e232-423a-bf5f-90903e6887c3.png" alt="Visual Studio Code" title="Visual Studio Code"/></code> &nbsp;
 
 
 
