@@ -39,5 +39,6 @@ I like listening to music by:
 * Toby Fox
 * Heaven Pierce Her
 * DM DOKURO
-I also like playing games. Iy top one favorite game of all time is Terraria.
+  
+I also like playing games. My top one favorite game of all time is Terraria.
 I have also recently started playing ULTRAKILL. Fraud blows.
